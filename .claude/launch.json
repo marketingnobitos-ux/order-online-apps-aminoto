@@ -28,7 +28,7 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": [
         "--prefix",
-        "C:/Order Online Aminoto/video-aminoto",
+        "C:/Kerja/20-konten/video-aminoto",
         "run",
         "dev",
         "--",
