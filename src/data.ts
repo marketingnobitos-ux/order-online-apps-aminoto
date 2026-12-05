@@ -5,7 +5,7 @@ export const BRANCHES: Branch[] = [
     id: 'cipto',
     name: 'Aminoto Cipto',
     address: 'Jl. DR. Cipto Mangunkusumo No.199, Pekiringan, Kec. Kesambi, Kota Cirebon, Jawa Barat 45132',
-    mapsUrl: 'https://www.google.com/maps/place/Pecel+Lele+Sambel+Dadak+Aminoto/@-6.7228936,108.5501909,950m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e6ee3a563e85147:0xacc385845008a051!8m2!3d-6.7228936!4d108.5501909!16s%2Fg%2F11x0q5tsk2',
+    mapsUrl: 'https://maps.app.goo.gl/iGMg18sz2zbJRkQSA',
   },
   {
     id: 'sumber',
