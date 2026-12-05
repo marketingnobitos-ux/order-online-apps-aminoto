@@ -22,6 +22,21 @@
         "4173"
       ],
       "port": 4173
+    },
+    {
+      "name": "video-studio",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Order Online Aminoto/video-aminoto",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "3005",
+        "--no-open"
+      ],
+      "port": 3005
     }
   ]
 }
